@@ -8,13 +8,6 @@ public class GameRunner {
         GameField gameField = new GameField();
         gameField.addPlayer(new HumanPlayer());
         gameField.addPlayer(new BotPlayer());
-        gameField.addPlayer(new BotPlayer());
-        gameField.addPlayer(new BotPlayer());
-        gameField.addPlayer(new BotPlayer());
-        gameField.addPlayer(new BotPlayer());
-        gameField.addPlayer(new BotPlayer());
-        gameField.addPlayer(new BotPlayer());
-        gameField.addPlayer(new BotPlayer());
 
         GameLogic gameLogic = new GameLogic(gameField);
         gameLogic.startGame();
